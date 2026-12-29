@@ -261,7 +261,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 1.25rem;
+            padding: max(4.25rem, env(safe-area-inset-top)) 1rem 1rem;
             background: rgba(5, 11, 20, .78);
             backdrop-filter: blur(10px);
             -webkit-backdrop-filter: blur(10px);
@@ -274,9 +274,9 @@
         .photo-lightbox-frame {
             display: grid;
             place-items: center;
-            width: min(82vmin, 58rem);
-            height: min(82vmin, 58rem);
-            aspect-ratio: 1;
+            width: min(100%, 58rem);
+            height: min(82vh, calc(100vh - 5.25rem), 58rem);
+            height: min(82dvh, calc(100dvh - 5.25rem), 58rem);
             padding: clamp(.5rem, 2vw, 1.25rem);
             border: 1px solid var(--accent);
             background: rgba(16, 25, 35, .98);
@@ -463,10 +463,11 @@
                 gap: .8rem;
             }
             .experience-photo { align-self: flex-start; }
-            .photo-lightbox { padding: 1rem; }
+            .photo-lightbox { padding: max(4.25rem, env(safe-area-inset-top)) 1rem 1rem; }
             .photo-lightbox-frame {
-                width: min(90vw, 82vmin);
-                height: min(90vw, 82vmin);
+                width: 100%;
+                height: min(76vh, calc(100vh - 5.25rem));
+                height: min(76dvh, calc(100dvh - 5.25rem));
             }
         }
 
