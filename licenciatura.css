@@ -1,21 +1,21 @@
 .degree-page {
-    --paper: #191c1f;
-    --paper-deep: #23282b;
-    --ink: #f3f0e8;
-    --muted: #c4c3bc;
-    --rule: rgba(201, 173, 120, .3);
-    --accent: #c9aa70;
-    --accent-mid: #e6d4aa;
-    --accent-soft: #303638;
-    --accent-dark: #191c1f;
+    --paper: #1E2023;
+    --paper-deep: #4A5058;
+    --ink: #F1F3F5;
+    --muted: #C2C6CB;
+    --rule: rgba(74, 80, 88, .75);
+    --accent: #45D6C1;
+    --accent-mid: #AEB4BB;
+    --accent-soft: #34383D;
+    --accent-dark: #1E2023;
     background:
-        radial-gradient(ellipse at 82% 6%, rgba(201, 170, 112, .09), transparent 38rem),
+        radial-gradient(ellipse at 82% 6%, rgba(69, 214, 193, .09), transparent 38rem),
         var(--paper);
     color: var(--ink);
 }
 
 .degree-page header {
-    background: rgba(25, 28, 31, .96) !important;
+    background: rgba(30, 32, 35, .96) !important;
 }
 
 .degree-brand {
@@ -110,7 +110,7 @@
 .degree-section h2,
 .degree-contact h2 {
     color: var(--ink);
-    font-family: Georgia, 'Times New Roman', serif;
+    font-family: 'Jost', sans-serif;
     font-weight: 400;
     letter-spacing: -.045em;
 }
@@ -286,6 +286,7 @@
     padding: 0;
     overflow: hidden;
     border: 0;
+    border-radius: .55rem;
     background: var(--paper-deep);
     cursor: zoom-in;
 }
@@ -397,7 +398,7 @@
     padding: 2rem;
     border: 1px solid var(--rule);
     border-radius: .85rem;
-    background: linear-gradient(115deg, rgba(201, 170, 112, .13), rgba(255, 255, 255, .025));
+    background: linear-gradient(115deg, rgba(69, 214, 193, .13), rgba(255, 255, 255, .025));
 }
 
 .degree-contact h2 { max-width: 35rem; margin-top: .6rem; font-size: clamp(1.8rem, 4vw, 3rem); }
@@ -473,7 +474,7 @@
 
 @media (prefers-reduced-motion: no-preference) {
     .degree-focus-card { transition: background-color .2s ease, transform .2s ease; }
-    .degree-focus-card:hover { transform: translateY(-3px); background: rgba(201, 170, 112, .08); }
+    .degree-focus-card:hover { transform: translateY(-3px); background: rgba(69, 214, 193, .08); }
 }
 
 @media (prefers-reduced-motion: reduce) {
